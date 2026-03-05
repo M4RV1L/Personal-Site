@@ -43,6 +43,16 @@ const projectsData = [
         previewUrl: "/",
 
     },
+    {
+        id: 5,
+        title: "CoolRoof Analyzer",
+        description: "CoolRoof Analyzer",
+        image: "/images/projects/projects5.png",
+        tag: ["All", "Web"],
+        gitUrl: "https://github.com/M4RV1L/cool-roof",
+        previewUrl: "https://cool-roof-frontend.vercel.app/",
+
+    },
 ];
 
 const ProjectsSection = () => {
