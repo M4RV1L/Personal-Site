@@ -1,0 +1,177 @@
+:root {
+  --bg: #ffffff;
+  --text-main: #f0f4ff;
+  --text-muted: #9aa7c7;
+  --accent-cyan: #38bdf8;
+  --accent-purple: #8b5cf6;
+  --accent-orange: #ce85f3;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text-main);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-x: hidden;
+}
+
+#tsparticles {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 56px;
+  padding: 24px;
+  max-width: 900px;
+  width: 100%;
+  pointer-events: none;
+}
+
+.hero-left {
+  flex-shrink: 0;
+}
+
+.avatar {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  border: 2px solid rgba(56, 189, 248, 0.45);
+  box-shadow:
+    0 0 30px rgba(139, 92, 246, 0.35),
+    0 0 60px rgba(56, 189, 248, 0.15);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  pointer-events: auto;
+}
+
+.avatar:hover {
+  border-color: var(--accent-orange);
+  box-shadow:
+    0 0 35px rgba(117, 0, 179, 0.4),
+    0 0 65px rgba(139, 92, 246, 0.3);
+}
+
+.hero-right {
+  text-align: left;
+}
+
+.main-title {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 5rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+  background: linear-gradient(135deg, #5e5e5e 30%, #7c0ced 75%, #862be2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.85rem;
+  font-weight: 400;
+  margin-bottom: 12px;
+  color: var(--accent-purple);
+  text-shadow: 0 0 20px rgba(56, 189, 248, 0.25);
+}
+
+.roles {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  pointer-events: auto;
+}
+
+.social-links a {
+  color: #5e5e5e;
+  font-size: 2.5rem;
+  text-decoration: none;
+  transition: transform 0.2s ease, color 0.2s ease, filter 0.2s ease;
+}
+
+.social-links .custom-icon {
+  width: 1em;
+  height: 1em;
+  display: block;
+}
+
+.social-links a[aria-label="Instagram"]:hover {
+  color: #ea4a7f;
+  filter: drop-shadow(0 0 10px rgba(225, 48, 108, 0.6));
+}
+
+.social-links a[aria-label="Email"]:hover {
+  color: #ff0000;
+  filter: drop-shadow(0 0 10px rgba(255, 0, 0, 0.6));
+}
+
+.social-links a[aria-label="LinkedIn"]:hover {
+  color: #0a66c2;
+  filter: drop-shadow(0 0 10px rgba(10, 102, 194, 0.6));
+}
+
+.social-links a[aria-label="GitHub"]:hover {
+  color: #a855f7;
+  /* Su sfondo scuro il viola di GitHub risalta molto meglio del nero */
+  filter: drop-shadow(0 0 10px rgba(168, 85, 247, 0.6));
+}
+
+.social-links a[aria-label="TryHackMe"]:hover {
+  color: #88cc14;
+  /* Verde ufficiale TryHackMe */
+  filter: drop-shadow(0 0 10px rgba(136, 204, 20, 0.6));
+}
+
+@media (max-width: 720px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 28px;
+  }
+
+  .hero-right {
+    text-align: center;
+  }
+
+  .avatar {
+    width: 180px;
+    height: 180px;
+  }
+
+  .main-title {
+    font-size: 3.6rem;
+  }
+
+  .subtitle {
+    font-size: 1.4rem;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+}
